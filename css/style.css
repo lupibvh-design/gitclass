@@ -1,2 +1,52 @@
-body {background: #23aeea;
-color: red;}
+
+/* General Styles */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(120deg, #0d6efd, #212529);
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Cards */
+
+.card {
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Team Images */
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 30px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+}
